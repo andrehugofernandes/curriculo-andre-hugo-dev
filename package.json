@@ -1,0 +1,13 @@
+{
+  "name": "cyberpunk-resume",
+  "version": "1.0.0",
+  "description": "Cyberpunk-themed HTML resume",
+  "scripts": {
+    "dev": "python -m http.server 3000",
+    "build": "echo 'Static site - no build needed'",
+    "start": "python -m http.server 3000"
+  },
+  "keywords": ["resume", "cyberpunk", "html", "portfolio"],
+  "author": "Andre Hugo Fernandes",
+  "license": "MIT"
+}
