@@ -2,14 +2,14 @@
   "version": 2,
   "builds": [
     {
-      "src": "curriculo_cyberpunk.html",
+      "src": "curriculo_cyberpunk-nano-banana.html",
       "use": "@vercel/static"
     }
   ],
   "routes": [
     {
       "src": "/",
-      "dest": "/curriculo_cyberpunk.html"
+      "dest": "/curriculo_cyberpunk-nano-banana.html"
     }
   ]
 }
